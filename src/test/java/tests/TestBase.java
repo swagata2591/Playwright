@@ -33,7 +33,8 @@ public class TestBase {
             br = play.webkit().launch();
 
         }else {
-            br =play.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+          //  br =play.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            br = play.chromium().launch();
         }
 
         page = br.newPage();
