@@ -17,6 +17,7 @@ public class TestBase {
     String url;
     String username;
     String passwrd;
+
     @BeforeMethod(alwaysRun = true)
     public void setup() throws IOException {
         play = Playwright.create();
