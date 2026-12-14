@@ -1,0 +1,9 @@
+<suite name = "TestSuite">
+    <test name = "Regression Test">
+        <classes>
+            <class name = "tests.FameworkbuildwithData"/>
+            <class name = "tests.Fameworkbuild"/>
+
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,15 @@
+[
+  {
+    "description": "QA Practice",
+    "category": "Workshop",
+    "city": "Kolkata",
+    "venue": "Saltlake",
+    "event_data_time": "2026-12-30T01:03",
+    "price": "250",
+    "total_seats": "25",
+    "name": "Andy",
+    "email": "abcz@gmail.com",
+    "phone_number": "4578900567"
+
+  }
+]
